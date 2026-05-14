@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+}
+
+.a {
+    background-color: rgb(158, 53, 53);
+    border: solid 2px #000000;
+    height: 20vh;
+}
